@@ -1,0 +1,18 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://jxmbttjy520a"
+valid=false
+
+[deps]
+
+source_file="res://assets/Goblin -Stay with me MV(OST)_128k.ogg"
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
